@@ -1,4 +1,4 @@
-# Lemon Paperplane Vue.js 插件
+# LemonPaperplane Vue.js 插件
 
 依赖 nodejs 插件，在 Node 模块上识别 Vue：
 

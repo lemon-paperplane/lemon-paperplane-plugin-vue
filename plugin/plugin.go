@@ -1,4 +1,4 @@
-// Package vue 是 Lemon Paperplane 的 Vue.js 插件：识别 Vue 与 Vite / Vue CLI / Nuxt，
+// Package vue 是 LemonPaperplane 的 Vue.js 插件：识别 Vue 与 Vite / Vue CLI / Nuxt，
 // 给出关键信息、默认脚本偏好，以及旧版 Vue CLI（webpack 4）在新 Node 上的预先提示与修复。
 package vue
 
